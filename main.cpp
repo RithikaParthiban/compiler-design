@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-#include "fileReader.h"
+#include "fileReader/fileReader.h"
 
 int main(int argc , char* argv[]){
 
