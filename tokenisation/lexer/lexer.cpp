@@ -30,19 +30,19 @@ std::vector<Token> Lexer::tokenise(const std::string& source){
                 break;
 
             case '*':
-                tokens.push_back(Token(TokenType::MULTIPLY, "*"));
+                tokens.push_back(Token(TokenType::MULTIPLY , "*"));
                 break;
 
             case '/':
-                tokens.push_back(Token(TokenType::DIVIDE, "/"));
+                tokens.push_back(Token(TokenType::DIVIDE , "/"));
                 break;
 
             case '(':
-                tokens.push_back(Token(TokenType::LEFT_PAREN, "("));
+                tokens.push_back(Token(TokenType::LEFT_PAREN , "("));
                 break;
 
             case ')':
-                tokens.push_back(Token(TokenType::RIGHT_PAREN, ")"));
+                tokens.push_back(Token(TokenType::RIGHT_PAREN , ")"));
                 break;
         
             default:
